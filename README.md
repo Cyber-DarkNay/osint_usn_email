@@ -25,6 +25,7 @@
 ## 🚀 Instalasi
 
 ```bash
-git clone https://github.com/Cyber-DarkNay/OSINT-Username.git
-cd OSINT-Username
+git clone https://github.com/Cyber-DarkNay/osint_usn_email.git
+cd osint_usn_email
 pip install -r requirements.txt
+
